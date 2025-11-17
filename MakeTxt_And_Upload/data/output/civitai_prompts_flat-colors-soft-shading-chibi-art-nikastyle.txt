@@ -1,0 +1,18 @@
+name : Flat_colors_-_NikaStyle.safetensors ,steps : 40, cfg : 9.0, sampler : euler_ancestral, scheduler : karras, checkpoint : unholyDesireMixSinister_v50.safetensors, lora : { ppw_v8_Illuv1_128.safetensors : 0.70, Flat_colors_-_NikaStyle.safetensors : 1.00 }
+
+# Civitai URL: https://civitai.com/models/1940918/flat-colors-soft-shading-chibi-art-nikastyle
+# 1. image
+FlatNika, HDR, 8K, masterpiece, best quality, amazing quality, very aesthetic, 1girl, horse ears, animal ears, solo, bow, red bow, bangs, long hair, closed mouth, looking at viewer, red bowtie, horse girl, white background, grey hair, bowtie, purple eyes, simple background, brown headwear, hair bow, portrait, ... Show more
+
+# 2. image
+FlatNika, flat colors, no outline, minimal outlines, soft shading, anime 2d, masterpiece, best quality, chibi, animal ears, pink hair, sparkling eyes, cute smile, simple background, simple shapes ... Show more
+
+# 3. image
+FlatNika, HDR, 8K, masterpiece, best quality, amazing quality, very aesthetic, 1girl, solo, orange hair, jacket, v, fang, scrunchie, ahoge, looking at viewer, open mouth, black shirt, hair scrunchie, nail polish, black scrunchie, orange eyes, shirt, jewelry, ring, long sleeves, side ponytail, ... Show more
+
+# 4. image
+FlatNika, HDR, 8K, masterpiece, best quality, amazing quality, very aesthetic, flat_colors, limited_palette, simplified_details, 2d_illustration, 1girl, long hair, solo, bodysuit, white hair, blue eyes, pantyhose, very long hair, headgear, neon trim, dress, short dress, colored eyelashes, sidelocks, hime cut, looking at viewer, microdress, ... Show more
+
+# 5. image
+FlatNika, HDR, 8K, masterpiece, best quality, amazing quality, very aesthetic, flat_colors, limited_palette, simplified_details, 2d_illustration, 1girl, shorts, solo, animal ears, red-framed eyewear, brown hair, red jacket, glasses, shirt, jacket, white shirt, black shorts, dolphin shorts, tail, ponytail, looking at viewer, ahoge, breasts, long hair, open jacket, ... Show more
+

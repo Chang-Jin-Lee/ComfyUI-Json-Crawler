@@ -1,0 +1,4 @@
+name : image_model.safetensors ,steps : 40, cfg : 9.0, sampler : euler_ancestral, scheduler : karras, checkpoint : unholyDesireMixSinister_v50.safetensors, lora : { ppw_v8_Illuv1_128.safetensors : 0.70 }
+
+# Civitai Image URL: https://civitai.com/images/92787376
+(masterpiece,best quality,amazing quality:1.2),very aesthetic,absurdres,highres,newest,ray tracing,attentive,8k,original,HDR colours,raw, pastel color palette, glitch art style, soft faded colors, muted blue and pink tones, girl with loose dark hair, wearing white tank top and faded jeans, jacket falling off shoulders, pink and blue censorship bars over face and body, vintage poster texture, minimalist background, emotional surreal atmosphere

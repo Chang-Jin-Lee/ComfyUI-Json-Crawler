@@ -1,0 +1,4 @@
+name : image_model.safetensors ,steps : 25, cfg : 5.5, sampler : DPM++ 2M KARRAS, scheduler : karras, checkpoint : unholyDesireMixSinister_v50.safetensors, lora : { ppw_v8_Illuv1_128.safetensors : 0.70, Speech_Bubble_BUZZ_ME_IL-500.safetensors : 1.00, Masami_Obari_Style.safetensors : 1.00 }
+
+# Civitai Image URL: https://civitai.com/images/109909928
+masterpiece, best quality, very aesthetic, ultra detailed, intricate details, hd, explicit, solo, souryuu asuka langley, 1girl, auburn hair, long hair, hair clips, blue eyes, tokyo-3 school uniform, good text, perfect text, speech bubble,english text, talking, "BUZZ ME" in the speech bubble, classroom, M4s4m1 0b4r1, retro style

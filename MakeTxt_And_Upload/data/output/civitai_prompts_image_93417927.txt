@@ -1,0 +1,4 @@
+name : image_model.safetensors ,steps : 40, cfg : 9.0, sampler : euler_ancestral, scheduler : karras, checkpoint : unholyDesireMixSinister_v50.safetensors, lora : { ppw_v8_Illuv1_128.safetensors : 0.70, Nyatatat.safetensors : 1.00 }
+
+# Civitai Image URL: https://civitai.com/images/93417927
+hatsune miku, 1girl, solo, long hair, looking at viewer, blush, smile, open mouth, blue eyes, simple background, shirt, hair between eyes, twintails, blue hair, white shirt, upper body, :d, teeth, necktie, collared shirt, tears, sweater, aqua eyes, aqua hair, fangs, bandages, pink background, crying, bandaid, crying with eyes open, bandaid on face, black sweater, pink necktie, bandage on face, masterpiece, best quality, ultra-detailed, highest quality, official art, latest, very awa, very aesthetic, detailed shading, (detailed background, complex background), amazing quality, intricate, hyper-detailed, excellent, absurdres, latest

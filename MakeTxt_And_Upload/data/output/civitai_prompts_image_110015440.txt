@@ -1,0 +1,6 @@
+name : image_model.safetensors ,steps : 25, cfg : 3.5, sampler : DPM++ 2M KARRAS, scheduler : karras, checkpoint : unholyDesireMixSinister_v50.safetensors, lora : { ppw_v8_Illuv1_128.safetensors : 0.70, NeedBuzz_sign_Illustrious.safetensors : 1.00, Kobeni_Higashiyama__.safetensors : 1.00 }
+
+# Civitai Image URL: https://civitai.com/images/110015440
+best quality, need_buzz, holding sign, (chainsaw man), 1girl, 
+kobeni, hair ornament, mole, mole under mouth, hairclip, multiple moles, single sidelock, mole under eye, brown hair, bangs, short ponytail, brown eyes, short hair
+crying, tears, street background, blurred background

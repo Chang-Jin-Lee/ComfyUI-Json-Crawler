@@ -1,0 +1,32 @@
+services:
+  maketxt_and_upload:
+    build: .
+    image: maketxt_and_upload:latest
+    container_name: maketxt_and_upload
+    environment:
+      - TZ=Asia/Seoul
+      # Crawler
+      - CRAWL_INTERVAL=60
+      - CRAWL_MAX_ITEMS=20
+      - CHROME_DEBUGGER=127.0.0.1:9222
+      # API
+      - API_HOST=0.0.0.0
+      - API_PORT=8080
+      # Uploader
+      - WATCH_PATH=/app/data/output
+      - REMOTE_HOST=example.com
+      - REMOTE_PORT=22
+      - REMOTE_USER=user
+      - REMOTE_PATH=/remote/upload/path
+      - SSH_KEY_PATH=/app/data/ssh/id_ed25519
+      - UPLOAD_MAX_BYTES=52428800
+      # Generation options
+      # CHECKPOINT_MODE: 'fixed' (default, use DEFAULT_CHECKPOINT) or 'scraped' (use Resources used checkpoint if available)
+      - CHECKPOINT_MODE=fixed
+      - DEFAULT_CHECKPOINT=unholyDesireMixSinister_v50.safetensors
+      - DEFAULT_LORA_BASE=ppw_v8_Illuv1_128.safetensors
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
